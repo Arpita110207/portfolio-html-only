@@ -1,11 +1,11 @@
-# 💼 Personal Portfolio Website (HTML Only)
+#  Personal Portfolio Website (HTML Only)
 
 This is my **first beginner-level personal portfolio project**, built using only **HTML**.  
-As a first-year B.Tech CSE student at GL Bajaj Institute of Technology and Management, I created this project to start learning web development and showcase my learning journey.
+As a first-year B.Tech CSE student at Institute of Engineering and Management, Kolkata. I created this project to start learning web development and showcase my learning journey.
 
 ---
 
-## 🌟 Features
+##  Features
 
 - Self-introduction section
 - Educational background
@@ -15,28 +15,28 @@ As a first-year B.Tech CSE student at GL Bajaj Institute of Technology and Manag
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 
-> 💡 All files are written in plain HTML — no CSS or JS yet.  
+>  All files are written in plain HTML — no CSS or JS yet.  
 This project will be improved step by step as I learn more.
 
 ---
 
-## 🚀 Live Website
+## Live Website
 
 🔗 [Visit My Portfolio](https://arpita110207.github.io/portfolio-html-only/)
 
 ---
 
-## 📚 Tech Used
+## Tech Used
 
 - HTML5
 - GitHub Pages (for hosting)
 
 ---
 
-## 🙋‍♀️ About Me
+## About Me
 
 Hi! I’m **Arpita Singh**, a beginner in tech who strongly believes in:
 
@@ -46,7 +46,7 @@ I'm learning full-stack web development step-by-step and sharing my growth journ
 
 ---
 
-## 📫 Connect With Me
+## Connect With Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/arpita-btech-cse)
 - 📧 Email: arpita11022007@gmail.com
